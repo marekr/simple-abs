@@ -1,0 +1,18 @@
+# Example config.toml
+listen_addr = "0.0.0.0:8080"
+api_tokens = [
+  "my-secret-token-1",
+  "my-secret-token-2"
+]
+debug = true
+
+# Predefined containers
+[[containers]]
+name = "public"
+storage_path = "./data/public"
+anonymous_read = true
+
+[[containers]]
+name = "private"
+storage_path = "./data/private"
+anonymous_read = false

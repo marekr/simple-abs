@@ -1,6 +1,17 @@
 [package]
-name = "vcpkg-ac"
+name = "simple-abs"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+
+axum = "0.8.4"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+toml = "0.9.5"
+tower = "0.5.2"
+anyhow = "1"
+axum-extra = { version = "0.10.1", features = ["typed-header"] }
+hyper = "1"
+headers = "0.4"
+url = "2"
